@@ -1,0 +1,23 @@
+{
+  "slug": "redya-xiaohongshu",
+  "skillId": "redya-xiaohongshu",
+  "displayName": "小红书图文与实况图·红鸦 AI",
+  "category": "media",
+  "description": "Generate illustrated Xiaohongshu posts and Live Photos from a topic, product photos, or a reference post. Supports mobile publishing and iPhone Live Photo save QR codes. Generation uses the creator’s RedYA API key and credits.",
+  "repositoryName": "redya-skills",
+  "githubUrl": "https://github.com/rnthking/redya-skills/tree/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu",
+  "install": {
+    "npx": "npx skills add https://raw.githubusercontent.com/rnthking/redya-skills/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu/SKILL.md --skill redya-xiaohongshu"
+  },
+  "topics": [
+    "xiaohongshu",
+    "content-creation",
+    "live-photos"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "RedYA AI",
+    "url": "https://hy.ithinkai.cn"
+  },
+  "status": "active"
+}

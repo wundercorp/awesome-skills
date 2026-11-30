@@ -73,6 +73,7 @@ node scripts/generate-readme.mjs
 | Skill | Description | Install | Links |
 |---|---|---|---|
 | Ogilvideo | Motion-director-grade video analysis, storyboarding, prompt engineering, animation planning, agentic AI video direction, UI motion systems, production breakdowns, and QA for premium product videos and motion graphics. | `npx --yes skills add https://github.com/wundercorp/ogilvideo-skill --skill ogilvideo` | [GitHub](https://github.com/wundercorp/ogilvideo-skill)<br>[skills.sh](https://skills.sh/wundercorp/ogilvideo-skill/ogilvideo) |
+| 小红书图文与实况图·红鸦 AI | Generate illustrated Xiaohongshu posts and Live Photos from a topic, product photos, or a reference post. Supports mobile publishing and iPhone Live Photo save QR codes. Generation uses the creator’s RedYA API key and credits. | `npx skills add https://raw.githubusercontent.com/rnthking/redya-skills/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu/SKILL.md --skill redya-xiaohongshu` | [GitHub](https://github.com/rnthking/redya-skills/tree/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu) |
 
 ### Security
 
