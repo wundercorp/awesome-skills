@@ -26,6 +26,12 @@ node scripts/generate-readme.mjs
 |---|---|---|---|
 | Coherence | Prompt, skill, and technology-direction reconciliation guidance for turning mismatched requirements, overlapping skills, contradictory instructions, and implementation anti-patterns into a coherent strategy that works well together. | `npx --yes skills add https://github.com/wundercorp/coherence-skill --skill coherence` | [GitHub](https://github.com/wundercorp/coherence-skill)<br>[skills.sh](https://skills.sh/wundercorp/coherence-skill/coherence) |
 
+### Data
+
+| Skill | Description | Install | Links |
+|---|---|---|---|
+| eBay Data with SoldFetch | Research public eBay sold and active listings and item details through the SoldFetch MCP server or REST API. Guides agents through resale comparables and reporting displayed prices with uncertainty around accepted offers and sale dates. | `npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data` | [GitHub](https://github.com/ecom-crawl/soldfetch-agent-skills) |
+
 ### Deployment
 
 | Skill | Description | Install | Links |
