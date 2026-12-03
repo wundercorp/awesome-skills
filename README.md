@@ -72,6 +72,7 @@ node scripts/generate-readme.mjs
 
 | Skill | Description | Install | Links |
 |---|---|---|---|
+| Giky API Product Detail Macro Clip | Plan a restrained macro product clip from an approved reference. Use the live [Giky API](https://gikyapi.com/) schema and quote before approving generation, then review texture and geometry against the reference. | `npx --yes skills add https://github.com/shisan12323/giky-api-visual-planner --skill giky-catalog-detail-motion` | [GitHub](https://github.com/shisan12323/giky-api-visual-planner/tree/main/skills/giky-catalog-detail-motion) |
 | Ogilvideo | Motion-director-grade video analysis, storyboarding, prompt engineering, animation planning, agentic AI video direction, UI motion systems, production breakdowns, and QA for premium product videos and motion graphics. | `npx --yes skills add https://github.com/wundercorp/ogilvideo-skill --skill ogilvideo` | [GitHub](https://github.com/wundercorp/ogilvideo-skill)<br>[skills.sh](https://skills.sh/wundercorp/ogilvideo-skill/ogilvideo) |
 
 ### Security

@@ -1,0 +1,25 @@
+{
+  "slug": "giky-catalog-detail-motion",
+  "skillId": "giky-catalog-detail-motion",
+  "displayName": "Giky API Product Detail Macro Clip",
+  "category": "media",
+  "description": "Plan a restrained macro product clip from an approved reference. Use the live [Giky API](https://gikyapi.com/) schema and quote before approving generation, then review texture and geometry against the reference.",
+  "repositoryName": "giky-api-visual-planner",
+  "githubUrl": "https://github.com/shisan12323/giky-api-visual-planner/tree/main/skills/giky-catalog-detail-motion",
+  "homepage_url": "https://gikyapi.com/",
+  "install": {
+    "npx": "npx --yes skills add https://github.com/shisan12323/giky-api-visual-planner --skill giky-catalog-detail-motion"
+  },
+  "topics": [
+    "product-marketing",
+    "product-photography",
+    "motion-design",
+    "image-to-video"
+  ],
+  "license": "NOASSERTION",
+  "provider": {
+    "name": "Giky API",
+    "url": "https://gikyapi.com/"
+  },
+  "status": "active"
+}
