@@ -72,6 +72,7 @@ node scripts/generate-readme.mjs
 
 | Skill | Description | Install | Links |
 |---|---|---|---|
+| Kunavo | Catalog-first chat and image/video/music task workflows through Kunavo MCP tools or curl, with task polling and per-key usage checks. The MIT skill requires a Kunavo API key and prepaid balance for generation. | `npx --yes skills add https://github.com/cooldk/kunavo-claude-plugin --skill kunavo` | [GitHub](https://github.com/cooldk/kunavo-claude-plugin/tree/main/skills/kunavo) |
 | Ogilvideo | Motion-director-grade video analysis, storyboarding, prompt engineering, animation planning, agentic AI video direction, UI motion systems, production breakdowns, and QA for premium product videos and motion graphics. | `npx --yes skills add https://github.com/wundercorp/ogilvideo-skill --skill ogilvideo` | [GitHub](https://github.com/wundercorp/ogilvideo-skill)<br>[skills.sh](https://skills.sh/wundercorp/ogilvideo-skill/ogilvideo) |
 
 ### Security

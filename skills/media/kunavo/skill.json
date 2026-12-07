@@ -1,0 +1,24 @@
+{
+  "slug": "kunavo",
+  "skillId": "kunavo",
+  "displayName": "Kunavo",
+  "category": "media",
+  "description": "Catalog-first chat and image/video/music task workflows through Kunavo MCP tools or curl, with task polling and per-key usage checks. The MIT skill requires a Kunavo API key and prepaid balance for generation.",
+  "repositoryName": "kunavo-claude-plugin",
+  "githubUrl": "https://github.com/cooldk/kunavo-claude-plugin/tree/main/skills/kunavo",
+  "install": {
+    "npx": "npx --yes skills add https://github.com/cooldk/kunavo-claude-plugin --skill kunavo"
+  },
+  "topics": [
+    "agent-skill",
+    "media-generation",
+    "task-polling",
+    "api-usage"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Kunavo",
+    "url": "https://kunavo.com"
+  },
+  "status": "active"
+}
