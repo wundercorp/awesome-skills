@@ -72,6 +72,7 @@ node scripts/generate-readme.mjs
 
 | Skill | Description | Install | Links |
 |---|---|---|---|
+| Amazon Media | Guide agents through budgeted Amazon product-media extraction, owned-job follow-up, cached image and video retrieval, and supported playlist conversion. Supports AMZ Downloader MCP and a Python REST fallback with an API key. | `npx skills add ecom-crawl/amzdownloader-agent-skills --skill amazon-media` | [GitHub](https://github.com/ecom-crawl/amzdownloader-agent-skills) |
 | Ogilvideo | Motion-director-grade video analysis, storyboarding, prompt engineering, animation planning, agentic AI video direction, UI motion systems, production breakdowns, and QA for premium product videos and motion graphics. | `npx --yes skills add https://github.com/wundercorp/ogilvideo-skill --skill ogilvideo` | [GitHub](https://github.com/wundercorp/ogilvideo-skill)<br>[skills.sh](https://skills.sh/wundercorp/ogilvideo-skill/ogilvideo) |
 
 ### Security
