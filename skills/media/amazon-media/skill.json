@@ -1,0 +1,26 @@
+{
+  "slug": "amazon-media",
+  "skillId": "amazon-media",
+  "displayName": "Amazon Media",
+  "category": "media",
+  "description": "Guide agents through budgeted Amazon product-media extraction, owned-job follow-up, cached image and video retrieval, and supported playlist conversion. Supports AMZ Downloader MCP and a Python REST fallback with an API key.",
+  "repositoryName": "amzdownloader-agent-skills",
+  "githubUrl": "https://github.com/ecom-crawl/amzdownloader-agent-skills",
+  "homepage_url": "https://amzdownloader.com/",
+  "install": {
+    "npx": "npx skills add ecom-crawl/amzdownloader-agent-skills --skill amazon-media"
+  },
+  "topics": [
+    "amazon",
+    "product-media",
+    "product-images",
+    "video",
+    "mcp"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "AMZ Downloader",
+    "url": "https://amzdownloader.com/"
+  },
+  "status": "active"
+}
