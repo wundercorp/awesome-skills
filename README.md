@@ -72,6 +72,7 @@ node scripts/generate-readme.mjs
 
 | Skill | Description | Install | Links |
 |---|---|---|---|
+| Lead Scorer — Briefs to LinkedIn Posts | Turns a sourced editorial brief into LinkedIn drafts in the author’s voice, checks factual claims, and saves the drafts to the connected Lead Scorer workspace for review. | `npx skills add nymphar-ai/lead-scorer-plugin --skill briefs-to-linkedin-posts` | [GitHub](https://github.com/nymphar-ai/lead-scorer-plugin/tree/main/plugins/lead-scorer-outreach/skills/briefs-to-linkedin-posts) |
 | Ogilvideo | Motion-director-grade video analysis, storyboarding, prompt engineering, animation planning, agentic AI video direction, UI motion systems, production breakdowns, and QA for premium product videos and motion graphics. | `npx --yes skills add https://github.com/wundercorp/ogilvideo-skill --skill ogilvideo` | [GitHub](https://github.com/wundercorp/ogilvideo-skill)<br>[skills.sh](https://skills.sh/wundercorp/ogilvideo-skill/ogilvideo) |
 
 ### Security
