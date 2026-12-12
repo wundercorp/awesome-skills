@@ -1,0 +1,24 @@
+{
+  "slug": "briefs-to-linkedin-posts",
+  "skillId": "briefs-to-linkedin-posts",
+  "displayName": "Lead Scorer — Briefs to LinkedIn Posts",
+  "category": "media",
+  "description": "Turns a sourced editorial brief into LinkedIn drafts in the author’s voice, checks factual claims, and saves the drafts to the connected Lead Scorer workspace for review.",
+  "repositoryName": "lead-scorer-plugin",
+  "githubUrl": "https://github.com/nymphar-ai/lead-scorer-plugin/tree/main/plugins/lead-scorer-outreach/skills/briefs-to-linkedin-posts",
+  "install": {
+    "npx": "npx skills add nymphar-ai/lead-scorer-plugin --skill briefs-to-linkedin-posts"
+  },
+  "topics": [
+    "editorial-workflows",
+    "linkedin",
+    "content-marketing",
+    "mcp"
+  ],
+  "license": "UNLICENSED",
+  "provider": {
+    "name": "NYMPHAR.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "status": "active"
+}
